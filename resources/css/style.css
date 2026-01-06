@@ -1,0 +1,67 @@
+/* resources/css/app.css */
+body {
+    background: radial-gradient(circle, #1a1a1a 0%, #000000 100%);
+    color: #eeeeee;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-game {
+    background: rgba(20, 20, 20, 0.9);
+    border: 2px solid #d4a017; /* Màu vàng Gold */
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(212, 160, 23, 0.2);
+}
+
+.text-gold {
+    color: #d4a017;
+    text-shadow: 0 0 10px rgba(212, 160, 23, 0.5);
+}
+
+.btn-gold {
+    background-color: #d4a017;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: #fff;
+    box-shadow: 0 0 15px #d4a017;
+    transform: translateY(-2px);
+}
+
+.form-control {
+    background-color: #222;
+    border: 1px solid #444;
+    color: #fff;
+}
+
+.form-control:focus {
+    background-color: #333;
+    border-color: #d4a017;
+    color: #fff;
+    box-shadow: none;
+}
+.sidebar .nav-link {
+    border-radius: 8px;
+    padding: 12px 15px;
+    transition: 0.3s;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255, 204, 0, 0.1);
+    color: #ffcc00 !important;
+}
+
+.sidebar .btn-gold {
+    background-color: #ffcc00 !important;
+    color: #000 !important;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(255, 204, 0, 0.3);
+}
+
+.border-gold {
+    border-color: #ffcc00 !important;
+}
+        
